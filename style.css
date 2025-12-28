@@ -1,0 +1,194 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.main-section {
+    padding: 30px;
+    background-color: rgb(2, 19, 38);
+    border-radius:0px 0px 15px 15px;
+
+}
+.title-container {
+    width: 220px;
+    margin-right: 20px auto;
+   
+}
+.title-container .logu  {
+  
+  margin-bottom: 30px;
+}
+.title-container .logu a {
+    padding-right:3px;
+    color:white;
+    
+}
+.title-container .mac {
+    margin-bottom: 20px;
+}
+.title-container .job {
+    font-size:14px;
+    color:white;
+}
+.header-container {
+    width: 1140px;
+    height: 450px;
+  
+   
+ 
+}
+.heading {
+   
+    width:20%;
+  
+}
+.row-container {
+   
+ padding: 20px;
+    
+}
+.col-container {
+    display: flex;
+   
+    flex-wrap: wrap;
+    margin:20px;
+    margin-bottom: 90px;
+   
+}
+.tag-container {
+      width:16%;
+       text-align: center;
+        line-height: 25px;
+        text-align: start;
+        font-size: 10px;
+        margin:10px;
+        margin-left: 30px;
+       
+}
+.tag-container .pp {
+    font-size:14px ;
+    color:white
+}
+.tag-container .ap {
+    font-size: 14px;
+     color:white;
+}
+.tag-container .job {
+     font-size: 14px;
+     color:white;
+     
+}
+.app {
+    font-size: 30px;
+    margin-bottom: 20px;
+     color:white;
+
+}
+ .mac {
+    font-size: 13px;
+    font-weight: bold;
+     color:white;
+    
+}
+.sul {
+    font-size: 30px;
+    color:blue;
+    margin-bottom: 20px;
+     color:white;
+    
+}
+.mar {
+    font-size:15px;
+    padding-right: 40px;
+     color:white;
+}
+.sup {
+     font-size: 30px;
+    margin-bottom: 20px;
+    color:white;
+
+}
+.pr {
+    font-size:15px;
+    padding-right: 40px;
+    color:white;
+
+}
+.com {
+    font-size:30px;
+    color:white;
+    margin-bottom: 20px;
+
+}
+.ab {
+    font-size: 20px;
+    color:white;
+
+
+}
+.legal {
+    font-size: 30px;
+    color: white;
+    margin-bottom:20px;
+}
+.team {
+    font-size:20px;
+    color:white;
+}
+.textTera {
+    margin:10px;
+    box-sizing: border-box;
+  
+    
+}
+.textera-container {
+    display: flex;
+    border:1px solid black;
+    border-color:white;
+    height:150px;
+    padding: 20px;
+    border-radius: 14px;
+ 
+
+   
+}
+.text {
+     width:50%;
+    
+     margin: 20px auto;
+     margin-left: 20px;
+}
+.text h2 {
+    font-size: 23px; 
+    color:aliceblue;
+    margin-bottom:10px;  
+
+}
+.text p {
+    font-size:15px;
+    color:white;
+
+}
+.inp {
+    height:45px;
+    border-radius:1px;
+    width:50%;
+    padding: 20px;
+    border-radius:10px;
+    margin-left: 25%;
+   
+}
+.btn {
+    width:100px;
+    border-radius:10px;
+    background-color:red;
+    color:white;
+    font-size:18px;
+    height: 44px;
+    margin:auto;
+    padding:10px;
+    margin-left: 20px;
+    
+
+}
+
